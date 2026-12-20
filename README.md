@@ -23,7 +23,7 @@ If you also use opencode, [this fork of opencode-claude-memory](https://github.c
 ## Install
 
 ```sh
-dsh plugin --profile web add github:mattcarvercom/dsh-unified-memory#v1.0.8
+dsh plugin --profile web add github:mattcarvercom/dsh-unified-memory#v1.0.9
 ```
 
 Restart `dsh web` afterwards. The plugin starts in `dsh` mode (its own store in `~/.dsh/memory`); see [Modes](#modes) to share memories with Claude Code.
@@ -40,7 +40,7 @@ dsh plugin --profile web add ./dsh-unified-memory
 
 | | |
 |---|---|
-| dsh | Declared range `engines.dsh: >=0.3.0-rc.2 <0.3.1`; tested with DeepSeek Harness 0.3.0-rc.2 (upstream `5cbf6b8d61`, checkout `1bda6afae0`), `web` profile |
+| dsh | Declared range `engines.dsh: >=0.3.0-rc.4 <0.3.1`; tested with DeepSeek Harness 0.3.0-rc.4 (upstream `9e7a095561`, checkout `06a8075f56`), `web` profile |
 | Node | Whatever dsh requires (24.22.3+ or 26.13.1+), which includes the built-in `node:sqlite` used for search; tested on Node 24.22.3 |
 | Claude Code | Key and folder rules verified against Claude Code 2.1.282; only needed for `overlay` and `shared` modes |
 | Platforms | Linux and macOS tested paths; Windows paths follow the same key rule but are untested |
